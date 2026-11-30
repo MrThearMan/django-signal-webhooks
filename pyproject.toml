@@ -52,7 +52,7 @@ packages = [
 [tool.poetry.dependencies]
 Django = ">=5.2.19"
 asgiref = ">=3.13.0"
-httpx = ">=0.23.0"
+httpx = ">=0.29.0"
 cryptography = ">=50.0.2"
 django-settings-holder = ">=0.2.1"
 djangorestframework = { version = ">=3.18.3", optional = true }
@@ -60,7 +60,7 @@ typing-extensions = { version = ">=4.16.0", python = "<3.11" }
 
 [tool.poetry.group.test.dependencies]
 pytest = "9.2.0"
-coverage = "7.17.3"
+coverage = "7.17.5"
 freezegun = "1.5.5"
 pytest-django = "4.14.0"
 nox = "2026.10.20"
